@@ -96,7 +96,7 @@
     <h2>Live Demo</h2>
     <p>
       Access the deployed site here:
-      <span class="links">[[Your Deployed Link]](https://fetch-frontend-excrcise.vercel.app/)</span>
+      <span class="links"><link src="https://fetch-frontend-excrcise.vercel.app/" /></span>
     </p>
   </div>
 
