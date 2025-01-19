@@ -96,7 +96,9 @@
     <h2>Live Demo</h2>
     <p>
       Access the deployed site here:
-      <span class="links"><link src="https://fetch-frontend-excrcise.vercel.app/" /></span>
+      <span class="links"><a href="https://fetch-frontend-excrcise.vercel.app/" target="_blank" rel="noopener noreferrer">
+        https://fetch-frontend-excrcise.vercel.app/
+      </a></span>
     </p>
   </div>
 
