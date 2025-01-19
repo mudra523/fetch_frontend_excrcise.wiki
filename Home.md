@@ -1,97 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <title>Fetch Frontend Take-Home Exercise - Wiki</title>
-  <style>
-    /* Global Styles */
-    body {
-      margin: 0 auto;
-      max-width: 900px;
-      padding: 20px;
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      background-color: #f7f8fa;
-      color: #333;
-    }
-
-    h1, h2, h3 {
-      margin-top: 1em;
-      margin-bottom: 0.5em;
-    }
-
-    p, ul, ol {
-      margin-bottom: 1em;
-    }
-
-    a {
-      color: #1890ff;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    code {
-      background-color: #f1f1f1;
-      padding: 2px 4px;
-      border-radius: 4px;
-      font-size: 0.95em;
-    }
-
-    /* Banner */
-    .banner {
-      background-color: #eef5ff;
-      border-left: 4px solid #1890ff;
-      padding: 15px;
-      margin-bottom: 20px;
-      border-radius: 4px;
-    }
-
-    /* Section Layout */
-    .section {
-      background-color: #fff;
-      border: 1px solid #ddd;
-      padding: 15px;
-      border-radius: 4px;
-      margin-bottom: 20px;
-    }
-
-    .section h2 {
-      margin-top: 0;
-    }
-
-    /* Links */
-    .links a {
-      font-weight: bold;
-      color: #d9534f;
-    }
-
-    /* Screenshots */
-    .screenshots img {
-      max-width: 100%;
-      border: 1px solid #ccc;
-      border-radius: 4px;
-      margin: 10px 0;
-    }
-
-    /* List Styling */
-    ul {
-      list-style: disc inside;
-      margin-left: 20px;
-    }
-
-    ol {
-      margin-left: 20px;
-    }
-
-    /* Additional Visual Tweaks */
-    li {
-      margin-bottom: 0.5em;
-    }
-  </style>
-</head>
 <body>
 
   <h1>Fetch Frontend Take-Home Exercise</h1>
@@ -157,7 +65,9 @@
         https://frontend-take-home-service.fetch.com
       </a>
     </p>
-    <p>Endpoints:</p>
+    <p>
+      Endpoints:
+    </p>
     <ul>
       <li><code>/auth/login</code></li>
       <li><code>/auth/logout</code></li>
@@ -179,7 +89,7 @@
     <p><strong>Home Page</strong></p>
     <img src="https://raw.githubusercontent.com/mudra523/fetch_frontend_excrcise/refs/heads/main/public/HomePage.png" alt="Home Page" />
     <p><strong>Match Dog</strong></p>
-    <img src="https://raw.githubusercontent.com/mudra523/fetch_frontend_excrcise/refs/heads/main/public/MatchDog.png" alt="Match Dog" />
+    <img src="https://raw.githubusercontent.com/mudra523/fetch_frontend_excrcise/refs/heads/main/public/MatchDog.png" alt="Welcome Page" />
   </div>
 
   <div class="section" id="live-demo">
@@ -187,9 +97,9 @@
     <p>
       Access the deployed site here:
       <span class="links">
-        <a href="https://fetch-frontend-excrcise.vercel.app/" target="_blank" rel="noopener noreferrer">
-          https://fetch-frontend-excrcise.vercel.app/
-        </a>
+      <a href="https://fetch-frontend-excrcise.vercel.app/" target="_blank" rel="noopener noreferrer">
+        https://fetch-frontend-excrcise.vercel.app/
+      </a>
       </span>
     </p>
   </div>
@@ -197,19 +107,24 @@
   <div class="section" id="local-setup">
     <h2>Local Setup</h2>
     <ol>
-      <li>Clone the repository: <code>git clone [Your Repository URL]</code></li>
-      <li>Install dependencies: <code>npm install</code> or <code>yarn install</code></li>
-      <li>Run development server: <code>npm run dev</code> or <code>yarn dev</code></li>
+      <li>Clone the repository:
+        <code>git clone [Your Repository URL]</code>
+      </li>
+      <li>Install dependencies: 
+        <code>npm install</code> or <code>yarn install</code>
+      </li>
+      <li>Run development server: 
+        <code>npm run dev</code> or <code>yarn dev</code>
+      </li>
       <li>Open <code>http://localhost:3000</code> in your browser.</li>
       <li>Log in with a name and email to start browsing dogs.</li>
     </ol>
   </div>
 
   <p class="links">
-    <strong>GitHub Repository:</strong>
-    <a href="https://github.com/mudra523/fetch_frontend_excrcise" target="_blank" rel="noopener noreferrer">
-      https://github.com/mudra523/fetch_frontend_excrcise
-    </a>
+    <strong>GitHub Repository:</strong><a href=" https://github.com/mudra523/fetch_frontend_excrcise" target="_blank" rel="noopener noreferrer">
+         https://github.com/mudra523/fetch_frontend_excrcise
+      </a>
   </p>
 
 </body>
