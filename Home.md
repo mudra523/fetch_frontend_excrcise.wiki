@@ -1,51 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Fetch Frontend Take-Home Exercise - Wiki</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      max-width: 800px;
-      margin: 0 auto;
-      padding: 20px;
-    }
-    h1, h2, h3 {
-      margin: 1em 0 0.5em;
-    }
-    p {
-      margin-bottom: 1em;
-    }
-    ul {
-      margin-bottom: 1em;
-    }
-    code {
-      background-color: #f5f5f5;
-      padding: 2px 4px;
-      border-radius: 4px;
-    }
-    .banner {
-      background-color: #f4f9ff;
-      border: 1px solid #d3e3ff;
-      padding: 10px;
-      margin-bottom: 20px;
-      border-radius: 6px;
-    }
-    .section {
-      margin-bottom: 2em;
-    }
-    .screenshots img {
-      max-width: 100%;
-      margin: 10px 0;
-      border: 1px solid #ccc;
-      border-radius: 4px;
-    }
-    .links {
-      font-weight: bold;
-    }
-  </style>
-</head>
 <body>
 
   <h1>Fetch Frontend Take-Home Exercise</h1>
@@ -129,18 +83,20 @@
   <div class="section screenshots" id="screenshots">
     <h2>Screenshots</h2>
     <p><strong>Welcome Page</strong></p>
-    <img src="welcome-page-screenshot.png" alt="Welcome Page" />
+    <img src="https://raw.githubusercontent.com/mudra523/fetch_frontend_excrcise/refs/heads/main/public/WelcomePage.png" alt="Welcome Page" />
     <p><strong>Login Page</strong></p>
-    <img src="login-page-screenshot.png" alt="Login Page" />
+    <img src="https://raw.githubusercontent.com/mudra523/fetch_frontend_excrcise/refs/heads/main/public/LogInPage.png" alt="Login Page" />
     <p><strong>Home Page</strong></p>
-    <img src="home-page-screenshot.png" alt="Home Page" />
+    <img src="https://raw.githubusercontent.com/mudra523/fetch_frontend_excrcise/refs/heads/main/public/HomePage.png" alt="Home Page" />
+    <p><strong>Match Dog</strong></p>
+    <img src="https://raw.githubusercontent.com/mudra523/fetch_frontend_excrcise/refs/heads/main/public/MatchDog.png" alt="Welcome Page" />
   </div>
 
   <div class="section" id="live-demo">
     <h2>Live Demo</h2>
     <p>
       Access the deployed site here:
-      <span class="links">[Your Deployed Link]</span>
+      <span class="links">[[Your Deployed Link]](https://fetch-frontend-excrcise.vercel.app/)</span>
     </p>
   </div>
 
