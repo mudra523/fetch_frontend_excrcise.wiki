@@ -96,9 +96,11 @@
     <h2>Live Demo</h2>
     <p>
       Access the deployed site here:
-      <span class="links"><a href="https://fetch-frontend-excrcise.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <span class="links">
+      <a href="https://fetch-frontend-excrcise.vercel.app/" target="_blank" rel="noopener noreferrer">
         https://fetch-frontend-excrcise.vercel.app/
-      </a></span>
+      </a>
+      </span>
     </p>
   </div>
 
@@ -120,7 +122,9 @@
   </div>
 
   <p class="links">
-    <strong>GitHub Repository:</strong> [Your Public Repo Link]
+    <strong>GitHub Repository:</strong><a href=" https://github.com/mudra523/fetch_frontend_excrcise" target="_blank" rel="noopener noreferrer">
+         https://github.com/mudra523/fetch_frontend_excrcise
+      </a>
   </p>
 
 </body>
